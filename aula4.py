@@ -1,5 +1,6 @@
 exemploAula4 = "commit"
 exemplo2 = "commit 2"
 exemplo3 = "commit 3"
+exemplo4 = "commit 4"
 
 print(F"{exemploAula4}")
